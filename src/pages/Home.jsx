@@ -7,7 +7,14 @@ function Home({ onAddToCart }) {
   return (
     <>
       {/* Первый экран */}
+
       <section className="hero">
+        <img
+          src={heroImage}
+          alt="Beauty-модель MELORA"
+          className="hero-background"
+        />
+
         <div className="hero-content">
           <p className="eyebrow">ТВОЙ ЕЖЕДНЕВНЫЙ РИТУАЛ КРАСОТЫ</p>
 
@@ -24,14 +31,6 @@ function Home({ onAddToCart }) {
           <Link to="/shop" className="primary-button">
             СМОТРЕТЬ КОЛЛЕКЦИЮ <span>→</span>
           </Link>
-        </div>
-
-        <div className="hero-image">
-          <img
-            src={heroImage}
-            alt="Beauty-модель MELORA"
-            className="hero-background"
-          />
         </div>
       </section>
 
