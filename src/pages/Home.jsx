@@ -3,12 +3,13 @@ import { products } from "../data/products";
 import ProductCard from "../components/ProductCard";
 import heroImage from "../assets/melora-hero.png";
 
-function Home({ onAddToCart }) {
+function Home({ onAddToCart, heroImage }) {
   return (
     <>
       {/* Первый экран */}
 
       <section className="hero">
+        <div className="hero-content">{/* Текст */} </div>
         <img
           src={heroImage}
           alt="Beauty-модель MELORA"

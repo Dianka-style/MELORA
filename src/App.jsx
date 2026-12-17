@@ -1,3 +1,4 @@
+import heroImage from "./assets/melora-hero.png";
 import { useState, useEffect } from "react";
 import {
   BrowserRouter,
@@ -9,7 +10,7 @@ import {
   useParams,
 } from "react-router-dom";
 
-import heroImage from "./assets/melora-hero.png";
+<assets />;
 
 import {
   Search,
@@ -26,7 +27,6 @@ import {
 } from "lucide-react";
 
 import { products } from "./data/products";
-import meloraHero from "./assets/melora-hero.png";
 
 import "./styles/global.css";
 import "./styles/app.css";
@@ -660,9 +660,10 @@ function Store() {
   const cartCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
   const shared = {
-    addToCart,
+    onAddToCart: addToCart,
     favorites,
     toggleFavorite,
+    heroImage,
   };
 
   return (
