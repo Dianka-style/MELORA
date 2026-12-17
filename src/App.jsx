@@ -10,8 +10,6 @@ import {
   useParams,
 } from "react-router-dom";
 
-<assets />;
-
 import {
   Search,
   Heart,
@@ -188,11 +186,7 @@ function Home(props) {
   return (
     <>
       <section className="hero">
-        <img
-          src="/src/assets/melora-hero.png"
-          alt="MELORA Beauty"
-          className="hero-background"
-        />
+        <img src={heroImage} alt="MELORA Beauty" className="hero-background" />
 
         <div className="hero-content">
           <p className="eyebrow">ТВОЙ ЕЖЕДНЕВНЫЙ РИТУАЛ КРАСОТЫ</p>
