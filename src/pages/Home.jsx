@@ -48,6 +48,8 @@ function Home({ onAddToCart }) {
               key={product.id}
               product={product}
               onAddToCart={onAddToCart}
+              favorites={favorites}
+              toggleFavorite={toggleFavorite}
             />
           ))}
         </div>

@@ -1,5 +1,6 @@
 import heroImage from "./assets/melora-hero.png";
 import { useState, useEffect } from "react";
+
 import {
   BrowserRouter,
   Routes,
@@ -160,7 +161,7 @@ function ProductCard({ product, addToCart, favorites, toggleFavorite }) {
         <button
           className="product-add"
           onClick={() => addToCart(product)}
-          aria-label="Добавить в корзину"
+          aria-label={`Добавить $ {product.name} в корзину`}
         >
           <Plus size={19} />
         </button>
@@ -654,7 +655,7 @@ function Store() {
   const cartCount = cart.reduce((sum, item) => sum + item.quantity, 0);
 
   const shared = {
-    onAddToCart: addToCart,
+    addToCart,
     favorites,
     toggleFavorite,
     heroImage,
